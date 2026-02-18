@@ -75,7 +75,7 @@ If you use your own dataset:
 
 ## Submission Parameters
 
-- The Submission Due Date is indicated in the [readme](../README.md#schedule) file.
+- The Submission Due Date is indicated in the [readme](../README.md#schedule) file. - Feb 23!!!
 - The branch name for your repo should be: assignment-1
 - What to submit for this assignment:
     + This Jupyter Notebook (assignment_1.ipynb) should be populated and should be the only change in your pull request.
